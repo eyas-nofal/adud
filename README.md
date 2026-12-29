@@ -7,8 +7,7 @@
 Adud helps people with disabilities connect with nearby volunteers for everyday assistance and discover accessible workshops in their community. The mobile application supports **Arabic** and **English**.
 
 **Role:** Team Lead · Eyas Nofal  
-**Mobile Stack:** Flutter, Dart, Provider, Firebase  
-**Companion Website:** [eyas-nofal/Adud-web](https://github.com/eyas-nofal/Adud-web) *(public Next.js & TypeScript source)*
+**Mobile Stack:** Flutter, Dart, Provider, Firebase
 
 > **Repository scope:** This repository is the canonical public case study for the Adud mobile project. The mobile application source code is kept in a private repository.
 
@@ -68,7 +67,6 @@ flowchart LR
 | **Authentication & Data** | Firebase Authentication, Cloud Firestore, Cloud Storage |
 | **Serverless & Notifications** | Cloud Functions, Firebase Cloud Messaging (FCM) |
 | **Location & Maps** | Google Maps, Geolocator, Geocoding |
-| **Web Companion** | Next.js, TypeScript, Tailwind CSS ([Adud-web](https://github.com/eyas-nofal/Adud-web)) |
 
 ---
 
